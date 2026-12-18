@@ -1,0 +1,1 @@
+google-adk[mcp]==2.17.0

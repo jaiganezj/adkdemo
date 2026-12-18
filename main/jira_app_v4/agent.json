@@ -1,0 +1,58 @@
+{
+  "name": "jira_observer_v4",
+  "description": "Observe and review Jira user stories without modifying them; store timestamped GCS audit logs and reports.",
+  "supportedInterfaces": [
+    {
+      "url": "http://127.0.0.1:8001/a2a/jira_app_v4",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "version": "0.0.1",
+  "capabilities": {
+    "streaming": true
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "jira_observer_v4",
+      "name": "observer",
+      "description": "Review Jira user stories and store timestamped GCS audit logs and reports.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "jira_observer_v4-jira_get_issue",
+      "name": "jira_get_issue",
+      "description": "Get details for an issue in the configured project, such as AD-123.",
+      "tags": [
+        "llm",
+        "tools"
+      ]
+    },
+    {
+      "id": "jira_observer_v4-jira_get_issues",
+      "name": "jira_get_issues",
+      "description": "Get full review data for multiple configured-project issues in one call.",
+      "tags": [
+        "llm",
+        "tools"
+      ]
+    },
+    {
+      "id": "jira_observer_v4-jira_search",
+      "name": "jira_search",
+      "description": "Search issues in the configured project using JQL conditions.\n\nProvide a JQL predicate only, without a project clause or ORDER BY.\nFor example: status = \"In Progress\".\n",
+      "tags": [
+        "llm",
+        "tools"
+      ]
+    }
+  ]
+}
