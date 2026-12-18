@@ -1,0 +1,31 @@
+{
+  "name": "jira_advisor_v5",
+  "description": "Advise on Jira user stories using structured review results supplied by an orchestrator.",
+  "supportedInterfaces": [
+    {
+      "url": "http://127.0.0.1:8001/a2a/jira_app_v5",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "version": "0.0.1",
+  "capabilities": {
+    "streaming": true
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "jira_advisor_v5",
+      "name": "model",
+      "description": "Advise on Jira user stories using structured review results supplied by an orchestrator.",
+      "tags": [
+        "llm"
+      ]
+    }
+  ]
+}

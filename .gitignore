@@ -1,6 +1,12 @@
 .venv/
 __pycache__/
+.DS_Store
+*.db
+.adk/
 *.py[cod]
 .env
 .env.*
 !.env.example
+main/jira_app_v3/reports/
+main/jira_app_v4/reports/
+main/jira_app_v5/reports/

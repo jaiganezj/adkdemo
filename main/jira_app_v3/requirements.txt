@@ -1,0 +1,2 @@
+google-adk[mcp]==2.17.0
+python-dotenv>=1.0,<2
